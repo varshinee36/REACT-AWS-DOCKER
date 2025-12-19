@@ -13,7 +13,7 @@ function App() {
         <img src={awsLogo} className="logo" alt="AWS logo" />
       </div>
       <h1>React + Docker + AWS</h1>
-      <h1>Vrshinee K.G</h1>
+      <h1>Swathy 23bcs154</h1>
     </>
   )
 }
